@@ -1,8 +1,4 @@
-👾 
+I'm a software designer living in New York, currently making AI products at Notion.
 
-Hey, I’m Brian.
-
-I’m a product designer, current making AI things at Notion.
-
-[More about me &rarr;](https://brianlovin.com) <br />
-[@brian_lovin on Twitter &rarr;](https://twitter.com/brian_lovin)
+[brianlovin.com](https://brianlovin.com) <br />
+[@brian_lovin](https://twitter.com/brian_lovin)
